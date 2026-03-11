@@ -1,0 +1,70 @@
+Path_Number,Study ID,Age,Sex,Grade,LN mets,Distant mets,Month embedded,Year embedded,Qubit Concentration (ng/ul),Total RNA,Type,Class,Location,isAggressive?
+S09-37567,A861_Pancreatic_NET_1,27,F,intermediate grade,absent,unknown,12,2009,132,3960,Pancreatic,1,foregut,yes
+S08-28682,A862_Pancreatic_NET_2,69,F,intermediate grade,absent,unknown,9,2008,61.4,1842,Pancreatic,1,foregut,yes
+S09-21602,A863_Pancreatic_NET_3,70,F,low-grade,absent,unknown,7,2009,10.9,327,Pancreatic,1,foregut,yes
+S10-25938,A864_Pancreatic_NET_4,72,F,low-grade,unknown,unknown,6,2010,86.6,2598,Pancreatic,1,foregut,yes
+S09-21819,A865_Pancreatic_NET_5,52,F,low-grade,unknown,unknown,7,2009,15.8,474,Pancreatic,1,foregut,yes
+S09-2684,A866_Pancreatic_NET_6,50,M,low-grade,unknown,unknown,1,2009,58,1740,Pancreatic,1,foregut,yes
+S05-29378,A867_Pancreatic_NET_7,60,F,low-grade,present,unknown,10,2005,89,2670,Pancreatic,1,foregut,yes
+S07-15066,A868_Pancreatic_NET_8,70,M,intermediate grade,unknown,unknown,5,2007,120,3600,Pancreatic,1,foregut,yes
+S08-3266,A869_Pancreatic_NET_9,31,M,low-grade,absent,unknown,1,2008,19.2,576,Pancreatic,1,foregut,yes
+S07-32283,A870_Pancreatic_NET_10,80,M,low-grade,absent,unknown,10,2007,66.2,1986,Pancreatic,1,foregut,yes
+S05-29719,A871_Intestinal_NET_1,47,M,low-grade,present,unknown,10,2005,31.4,942,Ileal,2,midgut,yes
+S03-29747,A872_Intestinal_NET_2,68,F,low-grade,present,unknown,10,2003,37.4,1122,Ileal,2,midgut,yes
+S09-1229,A874_Intestinal_NET_4,82,F,low-grade,present,present,1,2009,0,0,Ileal,2,midgut,yes
+S07-19877,A875_Intestinal_NET_5,69,F,low-grade,present,unknown,6,2007,62,1860,Ileal,2,midgut,yes
+S01-454,A876_Intestinal_NET_6,75,F,low-grade,present,present,1,2001,0,0,Ileal,2,midgut,yes
+S06-15503,A877_Intestinal_NET_7,81,F,low-grade,present,present,5,2006,17.7,531,Ileal,2,midgut,yes
+S09-12900,A878_Intestinal_NET_8,79,F,low-grade,unknown,unknown,4,2009,0,0,Ileal,2,midgut,yes
+S07-31688,A879_Intestinal_NET_9,64,F,low-grade,present,present,10,2007,18.4,552,Ileal,2,midgut,yes
+S09-27097,A880_Intestinal_NET_10,54,F,low-grade,present,present,9,2009,36,1080,Ileal,2,midgut,yes
+S03-1064,A922_Intestinal_NET_12,51,F,low-grade,present,unknown,1,2003,96.6,2898,Ileal,2,midgut,yes
+S03-8532,A923_Intestinal_NET_13,55,M,low-grade,present,unknown,4,2003,190,5700,Ileal,2,midgut,yes
+S06-27401,A924_Intestinal_NET_14,66,F,low-grade,present,unknown,9,2006,188,5640,Ileal,2,midgut,yes
+S13-11717,A925_Intestinal_NET_15,69,F,low-grade,present,unknown,4,2013,39,1170,Ileal,2,midgut,yes
+S00-20554,A927_Appendiceal_NET_2,34,F,low-grade,unknown,unknown,8,2000,62.4,1872,Appendiceal,3,midgut,no
+S01-22148,A928_Appendiceal_NET_3,24,F,low-grade,unknown,unknown,8,2001,120,3600,Appendiceal,3,midgut,no
+S02-32701,A929_Appendiceal_NET_4,59,F,low-grade,unknown,unknown,11,2002,7.62,228.6,Appendiceal,3,midgut,no
+S02-35162,A930_Appendiceal_NET_5,30,F,low-grade,unknown,unknown,12,2002,28.2,846,Appendiceal,3,midgut,no
+S03-3283,A931_Appendiceal_NET_6,50,F,low-grade,unknown,unknown,2,2003,79.4,2382,Appendiceal,3,midgut,no
+S03-15364,A932_Appendiceal_NET_7,40,F,low-grade,unknown,unknown,6,2003,61.2,1836,Appendiceal,3,midgut,no
+S10-17173,A934_Appendiceal_NET_9,51,M,low-grade,unknown,unknown,6,2010,72.2,2166,Appendiceal,3,midgut,no
+S11-3225,A935_Pancreatic_NET_11,76,M,intermediate grade,present,unknown,1,2011,76.8,2304,Pancreatic,1,foregut,yes
+S13-763,A936_Appendiceal_NET_10,66,F,low-grade,unknown,unknown,1,2013,106,3180,Appendiceal,3,midgut,no
+S09-35742,A938_Rectal_NET_2,47,M,low-grade,unknown,unknown,11,2009,49.8,1494,Rectal,4,hindgut,no
+S10-6666,A939_Rectal_NET_3,70,F,low-grade,unknown,unknown,3,2010,32.2,966,Rectal,4,hindgut,no
+S10-29080,A940_Rectal_NET_4,71,F,low-grade,unknown,unknown,10,2010,29080,872400,Rectal,4,hindgut,no
+S00-31966,A943_Pancreatic_NET_12,44,F,intermediate grade,present,unknown,12,2000,1000,30000,Pancreatic,1,foregut,yes
+S12-36214,A944_Rectal_NET_1,56,F,low-grade,unknown,unknown,11,2012,15.6,468,Rectal,4,hindgut,no
+S00-2655,AA1231_Appendiceal_NET,65,F,low-grade,absent,unknown,2,2000,274,8220,Appendiceal,3,midgut,no
+S14-1183,AA1232_Appendiceal_NET,42,F,low-grade,unknown,unknown,1,2014,286,8580,Appendiceal,3,midgut,no
+S14-25103,AA1233_Appendiceal_NET,42,M,low-grade,unknown,unknown,8,2014,182,5460,Appendiceal,3,midgut,no
+S06-24979,AA1234_Ileal_NET,82,M,low-grade,present,unknown,8,2006,272,8160,Ileal,2,midgut,yes
+S10-9523,AA1235_Ileal_NET,79,F,intermediate grade,present,unknown,3,2010,294,8820,Ileal,2,midgut,yes
+S14-463,AA1237_Ileal_NET,48,F,low-grade,present,unknown,1,2014,42.8,1284,Ileal,2,midgut,yes
+S15-411,AA1238_Ileal_NET,55,M,intermediate grade,present,present,1,2015,60.8,1824,Ileal,2,midgut,yes
+S15-11426,AA1239_Ileal_NET,63,M,low-grade,present,unknown,4,2015,10.8,324,Ileal,2,midgut,yes
+S00-8383,AA1240_Ileal_NET,70,M,low-grade,present,unknown,4,2000,165,4950,Ileal,2,midgut,yes
+S05-32368,AA1246_Pancreatic_NET,43,F,low-grade,absent,unknown,11,2005,96.8,2904,Pancreatic,1,foregut,yes
+S07-12032,AA1247_Pancreatic_NET,79,M,intermediate grade,absent,unknown,4,2007,121,3630,Pancreatic,1,foregut,yes
+S08-24720,AA1248_Pancreatic_NET,64,F,low-grade,absent,unknown,8,2008,60,1800,Pancreatic,1,foregut,yes
+S14-14952,AA1249_Pancreatic_NET,67,M,low-grade,unknown,unknown,5,2014,38.6,1158,Pancreatic,1,foregut,yes
+S15-5082,AA1250_Pancreatic_NET,68,F,low-grade,present,unknown,2,2015,15.2,456,Pancreatic,1,foregut,yes
+MS-15-26896,AA1251_Rectal_NET,70,F,low-grade,unknown,unknown,NaN,NaN,NaN,NaN,Rectal,4,hindgut,no
+S15-3158,AA1256_Appendix_NET,49,F,low-grade,unknown,unknown,2,2015,133,3990,Appendiceal,3,midgut,no
+S07-26017,AA1257_Ileal_NET,83,F,low-grade,absent,unknown,8,2007,258,7740,Ileal,2,midgut,yes
+S10-14967,AA1258_Ileal_NET,65,M,low-grade,present,unknown,5,2010,32.6,978,Ileal,2,midgut,yes
+S14-5055,AA1260_Ileal_NET,62,F,low-grade,absent,unknown,2,2014,31.4,942,Ileal,2,midgut,yes
+S15-7584,AA1261_Ileal_NET,65,M,low-grade,present,unknown,3,2015,14.4,432,Ileal,2,midgut,yes
+S15-12153,AA1262_Ileal_NET,80,M,low-grade,present,unknown,4,2015,10.8,324,Ileal,2,midgut,yes
+S05-21806,AA1263_Ileal_NET,58,M,low-grade,present,unknown,7,2005,53.4,1602,Ileal,2,midgut,yes
+S08-39473,AA1264_Ileal_NET,74,F,low-grade,absent,unknown,12,2008,108,3240,Ileal,2,midgut,yes
+S01-7842,AA1266_Pancreatic_NET,52,M,low-grade,absent,unknown,3,2001,464,13920,Pancreatic,1,foregut,yes
+S01-33002,AA1267_Pancreatic_NET,66,M,low-grade,absent,unknown,12,2001,548,16440,Pancreatic,1,foregut,yes
+S03-20624,AA1268_Pancreatic_NET,58,F,low-grade,absent,unknown,7,2003,155,4650,Pancreatic,1,foregut,yes
+S04-3346,AA1269_Pancreatic_NET,71,M,intermediate grade,present,unknown,2,2004,394,11820,Pancreatic,1,foregut,yes
+S14-3409,AA1271_Pancreatic_NET,77,F,low-grade,unknown,unknown,2,2014,50.2,1506,Pancreatic,1,foregut,yes
+S15-5037,AA1272_Pancreatic_NET,69,M,intermediate grade,present,unknown,2,2015,14,420,Pancreatic,1,foregut,yes
+S15-10217,AA1273_Pancreatic_NET,38,M,intermediate grade,present,present,4,2015,37.4,1122,Pancreatic,1,foregut,yes
+PS-15-22624,AA1274_Rectal_NET,53,F,low-grade,unknown,unknown,NaN,NaN,NaN,NaN,Rectal,4,hindgut,no
+PS-15-36874,AA1275_Rectal_NET,55,F,low-grade,unknown,unknown,NaN,NaN,NaN,NaN,Rectal,4,hindgut,no
